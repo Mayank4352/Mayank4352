@@ -2,10 +2,6 @@
 
 I build apps that actually solve problems mostly using Flutter, while exploring native as well.
 
-Right now I'm:
-- 🎓 In college, also interning at startups 
-- 📱 Building and shipping mobile apps  
-- 🛠️ Learning Kotlin and improving my backend game  
 
 Always up for working on something interesting.
 
