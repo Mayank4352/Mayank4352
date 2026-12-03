@@ -1,23 +1,21 @@
 ## Hey, I'm Mayank 👋
 
-I build apps that actually solve problems mostly using Flutter, while exploring native as well.
+I build intelligent mobile systems
 
-
-Always up for working on something interesting.
+My focus being bridging the gap between performance, scalability and flawless user experience.
 
 ---
 
 ### 🛠️ Tech Stack
 
 <div align="center">
-
-<img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white"/>
+  
+<img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white"/>
 <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white"/>
 <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white"/>
 <img src="https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=blue"/>
 
 <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white"/>
-<img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white"/>
 
 <img src="https://img.shields.io/badge/Node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white"/>
 <img src="https://img.shields.io/badge/NPM-CB3837?style=for-the-badge&logo=npm&logoColor=white"/>
@@ -46,8 +44,8 @@ Always up for working on something interesting.
 
 ---
 
-### 📈 What I'm Focused On
-- Building scalable Flutter apps  
+### 📈 What I Do
+- Building scalable Mobile Apps  
 - Integrating AI into real-world applications  
 - Exploring backend systems & system design  
 
